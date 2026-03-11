@@ -1,0 +1,12 @@
+{
+  "dataset_info": {
+    "name": "Principal Field Crops - Seeded Area",
+    "source": "Statistics Canada Table 32-10-0359-01",
+    "last_updated": "2026-03-05"
+  },
+  "data_dictionary": {
+    "crop_type": "The common name of the crop (standardized string).",
+    "year": "The harvest year (integer).",
+    "seeded_area_acres": "The total area seeded in acres (integer, commas and revision markers removed)."
+  }
+}

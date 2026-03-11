@@ -1,0 +1,68 @@
+﻿"Estimated areas, yield, production, average farm price and total farm value of principal field crops, in metric and imperial units c 1 2 3 4 5 6 7 8 9"
+"Frequency: Annual"
+"Table: 32-10-0359-01 (formerly CANSIM 001-0017)"
+"Release date: 2026-03-05"
+"Geography: Canada, Geographical region of Canada, Province or territory"
+""
+""
+
+"Harvest disposition","Seeded area (acres)",,,,
+"Geography","Canada",,,,
+"Type of crop","2022","2023","2024","2025","2026"
+"Barley 10 11","7,044,700","7,330,600r","6,405,400","6,135,800","6,440,800"
+"Canary seed 10","291,300","256,200","290,900","319,400","300,800"
+"Canola (rapeseed) 10 12","21,395,700","22,086,700r","22,010,800","21,623,100r","21,839,200"
+"Chick peas 10","233,800","315,500","480,500","541,000","575,000"
+"Corn for grain 10 13 14","3,623,500","3,824,500","3,650,900","3,782,200","3,846,200"
+"Flaxseed 10 15","778,900","609,200","503,500","620,200","753,200"
+"Lentils 10","4,321,300","3,668,500","4,210,100","4,379,600","4,137,600"
+"Oats 10 11","3,936,700","2,535,100r","2,899,900","2,996,100","2,903,400"
+"Peas, dry 10 16","3,368,100","3,047,600","3,212,800","3,509,700","3,078,300"
+"Soybeans 10 17","5,274,200","5,630,700","5,709,700","5,781,800","5,889,500"
+"Sunflower seed 10 18","94,100","99,200","60,000","75,600","66,100"
+"Wheat, all 10 19 20","25,425,600r","27,050,500r","26,773,500","27,031,900","26,737,500"
+"Wheat, durum 10","6,006,100","6,033,800","6,364,400","6,531,500","6,377,600"
+"Wheat, spring 10","18,074,000r","19,497,100r","18,943,000","18,808,900","18,781,100"
+"Wheat, winter seeded in fall 21","1,345,500","1,519,600","1,466,100","1,691,600","1,578,800"
+
+Symbol legend:
+r, revised
+
+
+"Table Corrections:"
+Date,Note
+"2019-10-11","On October 11, 2019, a correction was made to the 2018 Saskatchewan and Canada total summerfallow areas in hectares only. The area in acres was correct."
+"2019-12-12","On December 12, 2019, a correction has been made to the number for the production of dry coloured beans in hundredweight for Ontario and Canada in 2019. Both numbers have been divided by one thousand and yields have been adjusted to reflect the updated estimates."
+"2021-03-04","On March 4, 2021, the data for 2020 canary seed production in Manitoba were revised in both imperial and metric units."
+"2023-09-12","On September 12, 2023, the data for July 31, 2023 yield and production were restored to published values."
+"2016-12-13","On December 13, 2016, estimates for category "Wheat, all excluding durum wheat" in 2016 were corrected for the following geographies: Maritime provinces, East and Canada."
+
+
+
+Footnotes:
+1,"Field crop surveys collect data from Quebec, Ontario, Manitoba, Saskatchewan and Alberta on three occasions during the crop year (which extends from December to the following November). However, data are collected twice a year (in the Field Crops Survey - June on seeded areas and in the Field Crops Survey - November on final crop production) for Newfoundland and Labrador, Prince Edward Island, Nova Scotia, New Brunswick and British Columbia, which represent between 2% and 4% of national totals. As of July 2014 for the Atlantic Provinces and British Columbia, July and September production estimates are calculated using the final estimates of the last three crop years. The harvested area is first estimated based on the ratio obtained from the sum of harvested areas of the last three years over the sum of the seeded areas of the last three years. This average ratio is applied to their 2014 reported seeded acreage from the June survey. This estimated harvested area is then multiplied by the average yield of the last three years to estimate production."
+2,"Totals may not equal the sum of their parts due to the use of conversion factors or rounding of fractions to whole numbers."
+3,"On December 13, 2016, estimates for category "Wheat, all excluding durum wheat" in 2016 were corrected for the following geographies: Maritime provinces, East and Canada."
+4,"Starting in June 2018, for March, June and November occasions, the Canadian total for a given crop includes all provincial estimates, whether they are published or not based on quality and confidentiality factors. Note that overall, the estimates of the most important crops non-published in the past generally represent less than 5% of the Canadian total."
+5,"Starting in July 2019, model-based data were used estimate yield and production for the province of Manitoba for the July occasion."
+6,"Starting in July 2020, model-based data was used to estimate the July occasion yield and production for the provinces of Ontario, Quebec, Manitoba, Alberta, and Saskatchewan.  The July model incorporates coarse resolution satellite data from Statistics Canada's Crop Condition Assessment Program, data from Statistics Canada's field crop reporting series, and agroclimatic data.  "
+7,"Starting in September 2016, model-based data was used to estimate the September survey occasion yield and production for the provinces of Ontario, Quebec, Manitoba, Alberta, and Saskatchewan.  The September model incorporates coarse resolution satellite data from Statistics Canada's Crop Condition Assessment Program, data from Statistics Canada's field crop reporting series, and agroclimatic data up until the end of August.  In September 2020, an enhanced crop yield model that incorporates crop insurance was used."
+8,"Provincial estimates released for July and September occasions, based on coarse resolution remote sensing imagery, may be unavailable in some cases. Canada totals represent the sum of available estimates."
+9,"Starting in December 2022 seeding intentions, previously collected in March, are now collected in December."
+10,"Metric data were previously released in CANSIM table 001-0010, which is no longer available as of December 2017. Metric and imperial data are now both included in table 32-10-0359-01 (previously known as 001-0017)."
+11,"Data for British Columbia begin in 1910."
+12,"Estimates are not available for small area, which were grown in Alberta and Ontario between 1943 and 1945. Data begin in 1943 for Manitoba and Saskatchewan, in 1955 for Alberta, in 1967 for British Columbia, in 1983 for Ontario, in 1996 for Quebec, and in 2012 for New Brunswick, Prince Edward Island, Nova Scotia and Newfoundland and Labrador."
+13,"Data begin in 1941 for Manitoba, in 1979 for Alberta and in 1981 for Nova Scotia.  Data begin in 2006 for New Brunswick, in 2012 for Prince Edward Island, and in 2018 for Saskatchewan and British Columbia."
+14,"Respondents are asked to report the percentage moisture of their harvested corn for grain. Estimates of corn for grain production are calculated using a standard percentage moisture content of 15.5%."
+15,"Data for Quebec begin in 1910 and were discontinued in 1972. Data for Ontario also begin in 1910, but were discontinued in 1973, and data for British Columbia begin in 1924 and were discontinued in 1972."
+16,"Data were discontinued in 1931 for Prince Edward Island, Nova Scotia and New Brunswick, and in 1978 for Ontario and Quebec.  These were all re-activated in 2018."
+17,"Most of the soybean crop is grown in Ontario but it was also grown in small areas in other provinces in the years 1942 to 1945. The total for Canada included this production but provincial data were not shown. Data for Manitoba begin in 1956, were discontinued in 1960 and re-activated in 2001. Data begin in 1986 for Quebec and in 1991 for Prince Edward Island.  Data for Nova Scotia and New Brunswick start in 2010, in 2013 for Saskatchewan, and in 2018 for Newfoundland and Labrador, Alberta and British Columbia."
+18,"Data for Manitoba, Alberta and Saskatchewan begin in 1943.  Data were discontinued in 2005 for Alberta and in 2008 for Saskatchewan. Both re-start in 2018."
+19,"Seeded area, yield and production of all wheat in Alberta include relatively small estimates of winter wheat for years 1921 to 1977."
+20,"All wheat includes spring wheat, durum wheat and winter wheat seeded in the fall."
+21,"Data begin in 1908 for Ontario, in 1976 for Canada, Prairies and Alberta, in 1981 for Manitoba and Saskatchewan, in 1986 for Prince Edward Island, Nova Scotia, New Brunswick, and Quebec. Data begin in Newfoundland and Labrador and British Columbia in 2018. Average farm price and total farm value begin in 1978. "
+
+
+
+"How to cite: Statistics Canada. Table 32-10-0359-01  Estimated areas, yield, production, average farm price and total farm value of principal field crops, in metric and imperial units"
+https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901
